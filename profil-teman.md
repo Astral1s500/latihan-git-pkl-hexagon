@@ -1,0 +1,3 @@
+- **Nama:** Gusnaldi Rayhan Putra Hidayat 
+- **Asal Sekolah:** SMKN 11 Bandung (RPL)
+- **Fokus Utama:** Web Development & UI/UX
